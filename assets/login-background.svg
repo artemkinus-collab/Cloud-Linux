@@ -1,1 +1,27 @@
-333333333333333333333333333333
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">Cloud Linux — ночной цифровой город</title>
+<desc id="desc">Футуристический город в синих и бирюзовых оттенках под ночным небом.</desc>
+<defs>
+ <linearGradient id="sky" x2="1" y2="1"><stop stop-color="#07142f"/><stop offset=".48" stop-color="#101b48"/><stop offset="1" stop-color="#25113d"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#168bce" stop-opacity=".48"/><stop offset="1" stop-color="#168bce" stop-opacity="0"/></radialGradient>
+ <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#193b70"/><stop offset="1" stop-color="#08142e"/></linearGradient>
+ <linearGradient id="road" x2="0" y2="1"><stop stop-color="#10274b"/><stop offset="1" stop-color="#030817"/></linearGradient>
+ <pattern id="windows" width="34" height="42" patternUnits="userSpaceOnUse"><rect x="7" y="8" width="8" height="17" rx="2" fill="#53d8ff" opacity=".55"/><rect x="21" y="8" width="6" height="17" rx="2" fill="#8d7bff" opacity=".48"/></pattern>
+ <filter id="blur"><feGaussianBlur stdDeviation="36"/></filter>
+</defs>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<circle cx="1170" cy="260" r="330" fill="url(#glow)"/>
+<circle cx="380" cy="180" r="170" fill="#254e9d" opacity=".19" filter="url(#blur)"/>
+<g fill="#d9f5ff" opacity=".7"><circle cx="140" cy="120" r="2"/><circle cx="290" cy="250" r="1.6"/><circle cx="520" cy="90" r="2"/><circle cx="720" cy="190" r="1.5"/><circle cx="980" cy="105" r="2"/><circle cx="1320" cy="130" r="1.5"/><circle cx="1480" cy="300" r="2"/><circle cx="1130" cy="390" r="1.5"/></g>
+<path d="M0 590 L0 430 90 430 90 365 170 365 170 470 245 470 245 330 330 330 330 440 405 440 405 285 505 285 505 465 590 465 590 380 680 380 680 500 770 500 770 345 855 345 855 465 950 465 950 300 1055 300 1055 465 1140 465 1140 365 1230 365 1230 470 1310 470 1310 330 1400 330 1400 445 1485 445 1485 385 1600 385 1600 610Z" fill="#08152d"/>
+<g fill="url(#glass)" stroke="#2a6ca0" stroke-opacity=".65" stroke-width="2">
+<path d="M45 900V455l105-65 105 65v445Z"/><path d="M280 900V365l95-75 95 75v535Z"/><path d="M520 900V490l90-58 90 58v410Z"/><path d="M735 900V390l115-78 115 78v510Z"/><path d="M1000 900V350l120-85 120 85v550Z"/><path d="M1285 900V445l100-65 100 65v455Z"/><path d="M1500 900V475l70-45 70 45v425Z"/>
+</g>
+<g fill="url(#windows)" opacity=".85"><path d="M55 470h185v430H55z"/><path d="M295 380h155v520H295z"/><path d="M535 505h155v395H535z"/><path d="M750 410h200v490H750z"/><path d="M1015 370h210v530h-210z"/><path d="M1300 465h170v435h-170z"/><path d="M1510 495h90v405h-90z"/></g>
+<g fill="none" stroke-linecap="round"><path d="M0 650H1600" stroke="#28bfff" stroke-opacity=".25" stroke-width="2"/><path d="M0 710H1600" stroke="#9d69ff" stroke-opacity=".2"/><path d="M800 900L800 630M800 900L500 620M800 900L1100 620" stroke="#2ca9e9" stroke-opacity=".2" stroke-width="3"/></g>
+<path d="M0 620 Q800 550 1600 620V900H0Z" fill="url(#road)" opacity=".88"/>
+<path d="M800 620L690 900M800 620L910 900" stroke="#45d7ff" stroke-opacity=".35" stroke-width="3"/>
+<g fill="#9ceaff" opacity=".6"><rect x="170" y="650" width="90" height="3" rx="2"/><rect x="1320" y="690" width="130" height="3" rx="2"/><rect x="1040" y="790" width="80" height="3" rx="2"/></g>
+<g fill="none" stroke="#56d9ff" stroke-width="2" opacity=".65"><path d="M75 320h170M75 320v-24M245 320v-24"/><path d="M1190 210h210M1190 210v-24M1400 210v-24"/></g>
+<rect width="1600" height="900" fill="#020716" opacity=".22"/>
+</svg>
